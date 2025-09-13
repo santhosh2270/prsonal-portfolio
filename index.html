@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Santhosh — Web Developer</title>
+  <meta name="description" content="Santhosh — Web Developer. Portfolio featuring projects, skills, and contact." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Santhosh — Web Developer" />
+  <meta property="og:description" content="Portfolio: projects, skills, and contact." />
+  <meta property="og:type" content="website" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="brand">
+        <div class="logo">Santhosh</div>
+        <button id="lang-toggle" class="icon-btn" title="Toggle language" aria-label="Toggle language">EN</button>
+      </div>
+
+      <ul class="nav-links" id="nav-links" role="menubar">
+        <li role="none"><a role="menuitem" href="#home">Home</a></li>
+        <li role="none"><a role="menuitem" href="#about">About</a></li>
+        <li role="none"><a role="menuitem" href="#projects">Projects</a></li>
+        <li role="none"><a role="menuitem" href="#testimonials">Testimonials</a></li>
+        <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+        <button id="menu-toggle" class="icon-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        
+        <h1 id="hero-heading" class="hero-title">
+          <span id="type-target" aria-live="polite"></span>
+        </h1>
+        <p class="hero-sub">I craft modern, responsive web experiences — from prototypes to production.</p>
+
+        <div class="hero-cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <!-- Downloadable resume - place `resume.pdf` in root -->
+          <a class="btn outline" href="SANTHOSH R_Doc.pdf" download="Santhosh_Resume.pdf" id="download-resume">Download CV</a>
+        </div>
+      </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about fade-in" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <p class="lead">
+        I'm a full-stack web developer with experience in building responsive UI, REST APIs, and performant web applications.
+      </p>
+
+      <div class="about-grid">
+        <div class="card slide-up">
+          <h3>Background</h3>
+          <p>Computer Science degree, hands-on with React, Node.js, Express, and modern tooling.</p>
+        </div>
+
+        <div class="card slide-up">
+          <h3>Education & Experience</h3>
+          <ul>
+            <li>B.Tech Computer Science specialization in AIML</li>
+            <li>Bootcamp — Front End Web Dev</li>
+            <li>Have a internship and college experience</li>
+          </ul>
+        </div>
+
+        <div class="card slide-up skills-card" aria-hidden="false">
+          <h3>Skills</h3>
+          <div class="skill">
+            <label>HTML / CSS</label>
+            <div class="skill-bar"><div class="skill-fill" data-fill="90" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div>
+          </div>
+          <div class="skill">
+            <label>JavaScript (ES6+)</label>
+            <div class="skill-bar"><div class="skill-fill" data-fill="85"></div></div>
+          </div>
+          <div class="skill">
+            <label>React </label>
+            <div class="skill-bar"><div class="skill-fill" data-fill="80"></div></div>
+          </div>
+           <div class="skill">
+            <label>UI/UX</label>
+            <div class="skill-bar"><div class="skill-fill" data-fill="80"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects fade-in" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <p class="lead">Selected projects — click to view details.</p>
+
+      <div class="project-grid" role="list">
+        <!-- project card example -->
+        <article class="project-card" role="listitem">
+          <h3>Portfolio Website</h3>
+          <p>Responsive portfolio with PWA and theme support.</p>
+          <div class="project-meta">React • CSS • Netlify</div>
+          <div class="project-actions">
+            <button class="btn small" data-modal-target="#modal-1">View</button>
+            <a class="link" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="link" href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <article class="project-card" role="listitem">
+          <h3>Nike web clone</h3>
+          <p>Shopping cart, auth, and stripe demo (sample).</p>
+          <div class="project-meta">React • tailwind css • vite </div>
+          <div class="project-actions">
+            <button class="btn small" data-modal-target="#modal-2">View</button>
+            <a class="link" href="http://localhost:5173/" target="_blank" rel="noopener">Live</a>
+            <a class="link" href="https://github.com/santhosh2270/Nike-clone" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <article class="project-card" role="listitem">
+          <h3>Netflix Landing Page</h3>
+          <p>CMS-style blog with Markdown editor and admin panel.</p>
+          <div class="project-meta">Html • Css </div>
+          <div class="project-actions">
+            <button class="btn small" data-modal-target="#modal-3">View</button>
+            <a class="link" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="link" href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MODALS for projects -->
+    <div class="modal" id="modal-1" role="dialog" aria-modal="true" aria-labelledby="modal-1-title" hidden>
+      <div class="modal-inner">
+        <button class="modal-close" data-close>&times;</button>
+        <h3 id="modal-1-title">Portfolio Website</h3>
+        <p>A modern portfolio with progressive enhancement, theme toggle and PWA support.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS — Deployed on Netlify</p>
+        <img src="project1.jpg" alt="" class="modal-img" />
+        <p><a href="#" class="btn">View Live</a> <a href="#" class="link">Source Code</a></p>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-2" role="dialog" aria-modal="true" aria-labelledby="modal-2-title" hidden>
+      <div class="modal-inner">
+        <button class="modal-close" data-close>&times;</button>
+        <h3 id="modal-2-title">Nike Clone</h3>
+        <p>Shopping cart, product listing, and secure checkout integration demo.</p>
+        <p><strong>Tech:</strong> React, Node.js, Stripe</p>
+        <img src="project2.jpg" alt="" class="modal-img" />
+      </div>
+    </div>
+
+    <div class="modal" id="modal-3" role="dialog" aria-modal="true" aria-labelledby="modal-3-title" hidden>
+      <div class="modal-inner">
+        <button class="modal-close" data-close>&times;</button>
+        <h3 id="modal-3-title">Netflix Landing page</h3>
+        <p>Admin panel, markdown editor, and user authentication.</p>
+        <img src="project3.jpg" alt="" class="modal-img" />
+      </div>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="testimonials fade-in" aria-labelledby="testimonials-title">
+      <h2 id="testimonials-title">Testimonials</h2>
+      <div class="testimonials-inner">
+        <blockquote class="testimonial active" data-index="0">
+          <p>"Santhosh delivered a polished product ahead of schedule — great communicator."</p>
+          <cite>— Mentor A</cite>
+        </blockquote>
+        <blockquote class="testimonial" data-index="1">
+          <p>"Highly skilled frontend dev — very responsive and detail oriented."</p>
+          <cite>— Colleague B</cite>
+        </blockquote>
+        <div class="test-controls">
+          <button class="btn small" id="prev-test">Prev</button>
+          <button class="btn small" id="next-test">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact fade-in" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p class="lead">Interested in working together? Send a message.</p>
+
+      <!-- Example Formspree integration: replace {your-id} with your Formspree endpoint -->
+      <form id="contact-form" action="https://formspree.io/f/{sk8520461@gmail.com}" method="POST" novalidate>
+        <label class="sr-only" for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required />
+
+        <label class="sr-only" for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+        <label class="sr-only" for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+
+        <button type="submit" class="btn primary">Send Message</button>
+        <p class="form-note" id="form-note" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>© <span id="year"></span> Santhosh — Built with ❤️ • <a href="https://github.com/santhosh2270" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
